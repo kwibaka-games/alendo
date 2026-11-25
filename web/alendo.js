@@ -106,15 +106,8 @@ export function render(container, { view, actions, myUserId, onAction }) {
       });
     }
     svg.appendChild(polygon);
-    if (value) {
-      const disc = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-      disc.setAttribute('cx', String(cell.cx));
-      disc.setAttribute('cy', String(cell.cy));
-      disc.setAttribute('r', '0.23');
-      disc.setAttribute('class', `alendo-disc ${value}`);
-      svg.appendChild(disc);
-    } else if (myTurn && placeAction) {
-      // Forced hint: a gold marker, visually distinct from both disc colors.
+    if (!value && myTurn && placeAction) {
+      // Forced hint: a gold marker, visually distinct from both piece colors.
       const hint = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
       hint.setAttribute('cx', String(cell.cx));
       hint.setAttribute('cy', String(cell.cy));
