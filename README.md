@@ -1,10 +1,10 @@
-# kwibaka-game-alendo
+# alendo
 
 阿尔林铎棋 / Alendo — a triangular-board Othello variant from
 **Hypergryph's 《来自星尘》 (Ex Astris)** mini-game.
 
 Mounted as `src/games/alendo` on
-[kwibaka-boardgame-platform](https://github.com/ZangXuanyi/kwibaka-boardgame-platform).
+[kwibaka-boardgame-platform](https://github.com/kwibaka-games/boardgame-platform).
 
 - 8×8-equivalent regular hexagonal board made of 96 unit triangles (side 4).
 - Six centre pieces form a small hexagon (three black, three white).
